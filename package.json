@@ -1,5 +1,5 @@
 {
-  "name": "custom-action-functions",
+  "name": "delay",
   "version": "1.0.0",
   "private": "true",
   "description": "![Action Validation](https://github.com/betty-services/custom-action-functions-template/actions/workflows/main.yml/badge.svg?event=push)",
@@ -9,14 +9,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Betty-Services/custom-action-functions-template.git"
+    "url": "git+https://github.com/Betty-Blocks-Services/delay-function.git"
   },
-  "author": "Maarten Geerse",
+  "author": "Rob Dekker",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/Betty-Services/custom-action-functions-template/issues"
+    "url": "https://github.com/Betty-Blocks-Services/delay-function/issues"
   },
-  "homepage": "https://github.com/Betty-Services/custom-action-functions-template#readme",
+  "homepage": "https://github.com/Betty-Blocks-Services/delay-function#readme",
   "dependencies": {
     "@babel/preset-env": "^7.20.2",
     "graphql": "^16.6.0"

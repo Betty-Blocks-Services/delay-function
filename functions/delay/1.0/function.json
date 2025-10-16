@@ -1,0 +1,19 @@
+{
+  "label": "Delay",
+  "description": "Delays the action with the provided amount of milliseconds",
+  "category": "Flow",
+  "icon": {
+    "name": "ClockIcon",
+    "color": "Orange"
+  },
+  "options": [
+    {
+      "name": "ms",
+      "label": "Milliseconds",
+      "meta": {
+        "type": "Number"
+      }
+    }
+  ],
+  "yields": "NONE"
+}
